@@ -58,6 +58,5 @@ log.md         # 무슨 일이 있었는지 시간순 장부
 ## Credits
 
 - [Andrej Karpathy — LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) — 핵심 패턴 (ingest / query / lint, index와 log)
-- [Claudesidian](https://github.com/heyitsnoah/claudesidian), [Do Better Workspace](https://github.com/minsni/do-better-workspace) — PKM 스타터 키트 선례로부터 영감
 
 스킬과 구조는 이 저장소에서 새로 설계했습니다. 자유롭게 쓰고 고치세요 (MIT).
