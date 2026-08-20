@@ -1,20 +1,34 @@
 # Work Wiki Index
 
-이 문서는 Wiki의 시작점입니다. 새 자료를 정리한 뒤 관련 문서를 여기에 연결합니다.
+위키 전체의 지도입니다. 질문에 답할 때 AI는 이 문서부터 읽습니다. weave가 정리할 때마다 갱신합니다.
 
-## 시작 자료
+## 개념 (20_concepts)
 
-- [[00_inbox/example-voc]] — 고객지원 FAQ 개편 샘플 메모
+_아직 없음 — 첫 정리("00_inbox 정리해줘")를 하면 여기에 등재됩니다._
 
-## 핵심 개념
+## 사람·도구·시스템 (30_entities)
 
-- [[20_concepts/booking-decision-friction]] — 숙소 예약 결정 마찰 예시
+_아직 없음_
 
-## 반복 절차
+## 프로젝트 (40_projects)
 
-- [[50_playbooks/update-travel-page]] — 여행 페이지 업데이트 절차 예시
+_아직 없음_
 
-## 운영 기준
+## 플레이북 (50_playbooks)
 
-- [[SCHEMA]] — 자료 분류 기준
-- [[CLAUDE]] — AI 운영 설명서
+_아직 없음_
+
+## 질문과 답 (60_questions)
+
+_아직 없음_
+
+## 브리핑 (70_briefings)
+
+_아직 없음_
+
+## 운영 문서
+
+- [[SCHEMA]] — 분류 기준과 문서 규약
+- [[CLAUDE]] — AI 운영 규칙
+- [[GUIDE]] — 사람용 사용 가이드 (15분 실습 포함)
+- [[log]] — 시간순 활동 장부
